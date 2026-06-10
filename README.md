@@ -1,6 +1,6 @@
 # Portfolio Landing Page
 
-Static portfolio landing page deployed with GitHub Pages.
+Static portfolio landing page deployed from the `gh-pages` branch with GitHub Pages.
 
 Live URL:
 
